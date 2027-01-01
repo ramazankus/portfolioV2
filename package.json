@@ -14,13 +14,13 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/markdown-satteri": "0.4.10",
-    "@astrojs/sitemap": "^3.7.6",
-    "astro": "^7.4.13"
+    "@astrojs/markdown-satteri": "0.5.1",
+    "@astrojs/sitemap": "^3.7.8",
+    "astro": "^7.5.4"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2",
     "typescript": "^6.0.3"
   }
